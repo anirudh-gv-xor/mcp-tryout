@@ -28,7 +28,7 @@ description: 'Independently audit a file for bugs, fix all discovered issues, ve
 
 ### 3. Verify the Fixes
 - Run a syntax check (`node --check <target-file>`).
-- Exercise the application's endpoints or logic locally (for example, starting the server temporarily and running test requests covering happy paths and edge cases, then stopping the temporary process) to confirm all fixes work and no regressions were introduced.
+- Exercise the application's endpoints or logic locally (for example, starting the server temporarily and running test requests covering happy paths and edge cases) to confirm all fixes work and no regressions were introduced.
 
 ### 4. Branch, Commit, Push, and Raise PR to `main`
 - Sync `main` and create a descriptive feature branch:
